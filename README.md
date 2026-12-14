@@ -171,23 +171,4 @@ Sreenidhi Institute of Science and Technology
 Bachelor of Technology (B.Tech) in Computer Science
 
 2020 – 2024 | Hyderabad, India
-
-📊 GitHub Statistics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=thanayreddy&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thanayreddy&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
-<div align="center">
-
-💻 Building better backends, one API at a time.
-
-Thanks for visiting my GitHub profile!
-
-⭐ Feel free to explore my repositories.
-
 </div>
