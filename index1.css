@@ -747,8 +747,12 @@ hr {
 
     border: none;
     border-radius: 50%;
-    background: var(--accent);
-
+    /* background: var(--accent); */
+    background: linear-gradient(
+        145deg,
+        rgba(102, 126, 234, 0.24),
+        rgba(118, 75, 162, 0.18)
+    );
     display: flex;
     justify-content: center;
     align-items: center;
