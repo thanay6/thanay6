@@ -5,11 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Thanay Reddy K</title>
     <link rel="icon" type="image/jpg"  href="IMG_4553.JPG">
-    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="index1.css">
 </head>
 <body>
 
-    
+
     <header>
         <nav class="site-nav">
 
@@ -23,28 +23,36 @@
                         <a href="#home">Home</a>
                     </li>
                     <li>
-                        <a href="#Projects">Projects</a>
+                        <a href="#projects">Projects</a>
                     </li>
-                    <li><a href="#Exprience">Exprience</a></li>
+                    <li><a href="#Experience">Experience</a></li>
                     <li>
                         <a href="#About">About</a>
+                    </li>
+                    <li>
+                        <a href="#contact">Contact</a>
                     </li>
                     <li>
                         <a href="https://github.com/thanay6" target="_blank">Github</a>
                     </li>
 
                 </ul>
+                <div class="theme-toggle">
+                    <button id="themeToggle" class="theme-btn"
+                        aria-label="Switch to light mode">
+                        <img src="sun.png" alt="Switch theme" id="themeIcon">
+                    </button>
+                </div>
             </div>
 
-            <hr>
         </nav>
     </header>
 
-     <main id="main" class="home-main">
+    <main id="main" class="home-main">
 
-        <section id="home" class="intro-container">
+        <section  id="home" class="intro-container">
 
-            <div class="intro-copy">
+            <!-- <div class="intro-copy">
                 <h1 id="intro-name">Thanay Reddy K</h1>
                 <p class="intro-role"> Backend Engineer | Node.js | TypeScript | NestJS | Express.js</p>
                 <p class="intro-discription">Backend Engineer with 2.1 years of experience designing, developing, and maintaining scalable server-side applications using Node.js, TypeScript, Express.js, and NestJS.</p>
@@ -53,7 +61,54 @@
                     <a class="resume-link" href=ThanayReddy_NodeJs (1).pdf" target="_blank" >Résumé (PDF)</a>
                 </div>
 
+            </div> -->
+
+            <div id="About" class="intro-copy">
+
+                <p>Hello, I'm</p>
+
+                <h1 id="intro-name">
+                    Thanay Reddy K
+                </h1>
+                <!-- <div class="intro-image">
+                   <img src="IMG_4553.JPG"
+                       alt="Thanay Reddy K">
+               </div> -->
+            
+                <h2 class="intro-role">
+                    Backend Engineer | Node.js | TypeScript |
+                    NestJS | Express.js
+                </h2>
+            
+                <p class="intro-description">
+                    Backend Engineer with 2+ years of experience
+                    designing and developing scalable server-side
+                    applications. Experienced in REST APIs,
+                    database optimization, payment integrations
+                    and backend architecture.
+                </p>
+            
+                <div class="intro-actions">
+                
+                    <a href="#projects" class="project-button">
+                        View Projects
+                    </a>
+                
+                    <a href="#contact" class="project-button">
+                        Contact Me
+                    </a>
+                
+                    <a href="ThanayReddy_NodeJs (1).pdf"
+                       class="resume-link"
+                       target="_blank">
+                        Download Resume
+                    </a>
+                
+                </div>
+            
+                
             </div>
+
 
             <div class="intro-skills">
                 <h3>Languages</h3>
@@ -61,7 +116,8 @@
                     <img src="
                     JavaScript.svg" alt="JavaScript-ES6">
                     <img src="TypeScript-3178C6.svg" alt="TypeScript">
-                    <img src="SQL-4479A1.svg" alt="SQL-4479A1">
+                    <img src="SQL-4479A1.svg" alt="SQL">
+                    <img src="Java-ED8B00.svg" alt="Java">
                 </div>
                 <h3>BackEnd</h3>
                 <div class="lang">
@@ -69,14 +125,30 @@
                     <img src="Espressjs.svg" alt="Express.js">
                     <img src="NESTJS.svg" alt="NESTJS">
                     <img src="RESTAPI.svg" alt="RESTAPI">
-                    <!-- <img src="Graphql.svg" alt="Graphql"> -->
+                    <img src="Graphql.svg" alt="Graphql">
+                    <img src="Spring_Boot-6DB33F.svg" alt="Spring_Boot">
+                    <img src="Hibernate-59666C.svg" alt="Hibernate">
+                    <img src="Spring_Framework-6DB33F.svg" alt="Spring_Framework">
+                </div>
+                <h3>FrontEnd</h3>
+                <div class="lang">
+                    <img src="HTML5-E34F26.svg" alt="HTML">
+                    <img src="CSS3-1572B6.svg" alt="CSS">
+                    <img src="React-61DAFB.svg" alt="Readt.js">
+                    <img src="JavaScript-F7DF1E.svg" alt="JavaScript">
+                </div>
+                <h3>Databases</h3>
+                <div class="lang">
+                    <img src="MySql.svg" alt="MySQL">
+                    <img src="PostgreSql.svg" alt="PostgreSQL">
+                    <img src="mongoDB.svg" alt="mongoDB">
                 </div>
             </div>         
 
         </section>
         <hr>
 
-        <section id="About" class="about-countainer">
+        <section  class="about-countainer">
             <h3 id="about-me">About Me</h3>
             <div class="about-defi">    
                 <p>
@@ -176,117 +248,474 @@
         <hr>
 
         <section id="Experience" class="Experience">
+
             <h3>Professional Experience</h3>
-                
+
             <!-- Pilot Mobility -->
+
             <div class="company">
                 <h3>Pilot Mobility</h3>
-                <p>Software Developer</p>
+                <p>Software Developer | Backend Development & Team Leadership</p>
                 <p>Project Experience</p>
             
                 <ul>
                     <li>
-                        Developed and maintained backend services using Node.js,
-                        Express.js, JavaScript, and Sequelize ORM.
+                        Gained a strong understanding of the existing application architecture,
+                        business workflows, database structure, and backend services to identify
+                        improvement opportunities and support ongoing development.
                     </li>
+                
                     <li>
-                        Designed and implemented RESTful APIs for user management,
-                        driving packages, session scheduling, payments, rewards,
-                        and learner management.
+                        Analyzed and optimized existing backend APIs by improving database
+                        queries, reducing unnecessary processing, and refining application
+                        workflows to improve API response performance.
                     </li>
+                
                     <li>
-                        Worked with MySQL databases, including database schema
-                        design, associations, queries, transactions, and migrations.
+                        Implemented Redis caching to reduce repetitive database calls,
+                        improve data retrieval efficiency, and optimize frequently accessed
+                        application data.
                     </li>
+                
                     <li>
-                        Implemented role-based access control for Super Admin,
+                        Implemented asynchronous background job processing and event-driven
+                        workflows using BullMQ and Redis to handle time-consuming tasks
+                        outside the main request-response cycle.
+                    </li>
+                
+                    <li>
+                        Designed, developed, and maintained RESTful APIs for user management,
+                        driving packages, session scheduling, payments, rewards, and
+                        learner management.
+                    </li>
+                
+                    <li>
+                        Worked extensively with MySQL and Sequelize ORM, including database
+                        schema design, model associations, query optimization, transactions,
+                        and migrations.
+                    </li>
+                
+                    <li>
+                        Implemented and maintained role-based access control for Super Admin,
                         Admin, Staff, RSM, Pilot, and Learner roles.
                     </li>
+                
                     <li>
-                        Integrated payment workflows, notifications, and
-                        business logic for driving school operations.
+                        Managed backend development activities, coordinated task assignments,
+                        monitored implementation progress, and supported the team in resolving
+                        technical challenges.
                     </li>
+                
                     <li>
-                        Worked on debugging, production issue resolution,
-                        API improvements, and backend maintenance.
+                        Mentored junior developers, guided them through application architecture
+                        and backend development practices, and helped them understand existing
+                        business logic and coding standards.
+                    </li>
+                
+                    <li>
+                        Conducted code reviews, identified potential issues, suggested
+                        improvements, and encouraged maintainable, reusable, and scalable
+                        coding practices.
+                    </li>
+                
+                    <li>
+                        Investigated production issues, performed root cause analysis,
+                        implemented bug fixes, and maintained application stability
+                        through continuous backend improvements.
                     </li>
                 </ul>
             
-                <p><strong>Technologies:</strong> Node.js, Express.js, JavaScript,
-                    Sequelize, MySQL, REST APIs, JWT, Git</p>
+                <p>
+                    <strong>Technologies:</strong>
+                    Node.js, Express.js, JavaScript, Sequelize, MySQL, Redis,
+                    BullMQ, REST APIs, JWT, Git, PM2, Nginx, Docker
+                </p>
             </div>
-        
+
+           
             <!-- AHEX Technologies -->
             <div class="company">
                 <h3>AHEX Technologies</h3>
-                <p>Software Developer</p>
+                <p>Software Developer | Backend Development & Team Coordination</p>
                 <p>Apr 2024 – Apr 2026</p>
             
                 <ul>
                     <li>
-                        Developed scalable backend applications and RESTful APIs
-                        using Node.js, TypeScript, Express.js, and NestJS.
+                        Developed and maintained scalable backend applications and RESTful APIs
+                        using Node.js, TypeScript, Express.js, and NestJS, following modular
+                        and maintainable architecture principles.
                     </li>
+                
+                    <li>
+                        Collaborated directly with clients and stakeholders to understand
+                        business requirements, clarify technical expectations, discuss
+                        implementation approaches, and translate requirements into backend
+                        solutions.
+                    </li>
+                
+                    <li>
+                        Coordinated development activities within the team, distributed
+                        technical tasks, monitored implementation progress, and supported
+                        developers in resolving technical challenges.
+                    </li>
+                
                     <li>
                         Designed and implemented backend modules for authentication,
                         user management, e-commerce workflows, product management,
-                        and payment processing.
+                        payment processing, and third-party integrations.
                     </li>
+                
                     <li>
-                        Designed and optimized relational database structures
-                        using PostgreSQL and MySQL, along with Redis for caching.
+                        Designed and optimized relational database structures using
+                        PostgreSQL and MySQL, and implemented Redis caching to improve
+                        data access and application performance.
                     </li>
+                
                     <li>
-                        Implemented authentication and authorization using JWT,
-                        OAuth2, and Role-Based Access Control (RBAC).
+                        Implemented secure authentication and authorization mechanisms
+                        using JWT, OAuth2, and Role-Based Access Control (RBAC).
                     </li>
+                
                     <li>
-                        Integrated third-party services including Razorpay,
-                        Firebase, and AWS S3 for payment processing,
-                        notifications, and file management.
+                        Integrated third-party services, including Razorpay, Firebase,
+                        and AWS S3, for payment processing, notifications, and file management.
                     </li>
+                
                     <li>
-                        Worked with API documentation using Swagger/OpenAPI
-                        and collaborated on application testing and debugging.
+                        Worked on API documentation using Swagger/OpenAPI and collaborated
+                        on application testing, debugging, and production issue resolution.
                     </li>
+                
                     <li>
-                        Used Docker, PM2, Nginx, and Linux environments for
-                        application deployment and production maintenance.
+                        Used Docker, PM2, Nginx, and Linux environments for application
+                        deployment, monitoring, and production maintenance.
                     </li>
+                
                     <li>
-                        Explored and implemented scalable backend architectures,
-                        including modular, multi-tenant, and event-driven
-                        architectural approaches.
+                        Quickly learned and adopted new technologies, frameworks, and
+                        development concepts based on project requirements, and applied
+                        them to deliver practical backend solutions.
+                    </li>
+                
+                    <li>
+                        Explored and contributed to scalable backend architectures,
+                        including modular, multi-tenant, and event-driven architectural
+                        approaches.
+                    </li>
+                
+                    <li>
+                        Participated in code reviews, shared technical knowledge with
+                        team members, and encouraged reusable, readable, and maintainable
+                        coding practices.
                     </li>
                 </ul>
             
-                <p><strong>Technologies:</strong> Node.js, TypeScript, JavaScript,
-                    NestJS, Express.js, PostgreSQL, MySQL, Redis, AWS S3,
-                    Docker, RabbitMQ, REST APIs, Git</p>
+                <p>
+                    <strong>Technologies:</strong>
+                    Node.js, TypeScript, JavaScript, NestJS, Express.js,
+                    PostgreSQL, MySQL, Redis, AWS S3, Firebase, Razorpay,
+                    Docker, RabbitMQ, REST APIs, Swagger, Git
+                </p>
             </div>
+
         </section>
         <hr>
 
 
-        <!-- <section id="projects">
-            <h2>Projects</h2>
+        <section id="projects" class="projects-section">
+        
+            <h2>Featured Projects</h2>
+        
+            <p class="section-description">
+                Some of the backend applications and systems
+                I have worked on.
+            </p>
+        
+            <div class="projects-container">
+            
+                <!-- Project 1 -->
+                <div class="project-card">
+                
+                    <h3>Multi-Purpose Payment Gateway</h3>
+                
+                    <p class="project-status">
+                        In Progress
+                    </p>
+                
+                    <p>
+                        Developing a multi-purpose payment gateway
+                        supporting subscription-based payments,
+                        payment orders, transactions and multiple
+                        payment providers.
+                    </p>
+                
+                    <div class="project-tech">
+                        <span>Node.js</span>
+                        <span>Express.js</span>
+                        <span>Sequelize</span>
+                        <span>MySQL</span>
+                        <span>Razorpay</span>
+                    </div>
+                
+                    <div class="project-links">
+                        <a href="#" target="_blank">
+                            GitHub
+                        </a>
+                    </div>
+                
+                </div>
+            
+                <!-- Project 2 -->
+                <div class="project-card">
+                
+                    <h3>Pilot Backend Platform</h3>
+                
+                    <p>
+                        Developed backend services for user
+                        management, licensing, scheduling,
+                        payment workflows and dynamic role-based
+                        access control.
+                    </p>
+                
+                    <div class="project-tech">
+                        <span>Node.js</span>
+                        <span>Express.js</span>
+                        <span>Sequelize</span>
+                        <span>MySQL</span>
+                        <span>JWT</span>
+                    </div>
+                
+                    <div class="project-links">
+                        <a href="#" target="_blank">
+                            Project Details
+                        </a>
+                    </div>
+                
+                </div>
+            
+                <!-- Project 3 -->
+                <div class="project-card">
+                
+                    <h3>Real Estate Management Backend</h3>
+                
+                    <p>
+                        Worked on backend APIs and database
+                        optimization for real estate applications,
+                        focusing on efficient data retrieval,
+                        indexing and query performance.
+                    </p>
+                
+                    <div class="project-tech">
+                        <span>Node.js</span>
+                        <span>TypeScript</span>
+                        <span>PostgreSQL</span>
+                        <span>Redis</span>
+                    </div>
+                
+                    <div class="project-links">
+                        <a href="#" target="_blank">
+                            Project Details
+                        </a>
+                    </div>
+                
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                
+                    <h3>E-Voucher Management Platform</h3>
+                
+                    <p>
+                        Worked on backend APIs and database
+                        optimization for real estate applications,
+                        focusing on efficient data retrieval,
+                        indexing and query performance.
+                    </p>
+                
+                    <div class="project-tech">
+                        <span>Node.js</span>
+                        <span>TypeScript</span>
+                        <span>PostgreSQL</span>
+                        <span>Redis</span>
+                    </div>
+                
+                    <div class="project-links">
+                        <a href="#" target="_blank">
+                            Project Details
+                        </a>
+                    </div>
+                
+                </div>
+            
+            </div>
+        
+        </section>
+            
+        <section id="contact" class="contact-section">
+        
+            <h2>Get In Touch</h2>
+        
+            <p>
+                Interested in working together or have an
+                opportunity? Feel free to contact me.
+            </p>
+        
+            <div class="contact-container">
+            
+                
+                <!-- Contact Information -->
+                <div class="contact-details">
+                
+                    <h3>Contact Information</h3>
+                
+                    <p>
+                        <img
+                            src="placeholder-dark.png"
+                            alt="Location"
+                            class="social-icon"
+                            data-icon
+                            data-light="placeholder-dark.png"
+                            data-dark="placeholder-light.png">
+                        Hyderabad, India
+                    </p>
+                    <p>
+                        <img
+                            src="old-typical-phone.png"
+                            alt="Phone"
+                            class="social-icon"
+                            data-icon
+                            data-light="old-typical-phone.png"
+                            data-dark="old-typical-phone-light.png">
+                        +91 8555807757
+                    </p>
+                    <p>
+                        <img
+                            src="mail_dark.png"
+                            alt="email"
+                            class="social-icon"
+                            data-icon
+                            data-light="mail_dark.png"
+                            data-dark="mail_light.png">
+                        <a href="mailto:kothathanay6677@gmail.com" target="_blank">
+                            kothathanay6677@gmail.com
+                        </a>
+                    </p>
+                
+                    <p>
+                        <img
+                            src="envelopeDark.png"
+                            alt="LinkedIn"
+                            class="social-icon"
+                            data-icon
+                            data-light="linkedin-logo-dark.png"
+                            data-dark="linkedin-logo-light.png">
+                         <a href="https://www.linkedin.com/in/thanay-reddy-23501723a" target="_blank" rel="noopener noreferrer"> https://www.linkedin.com/in/thanay-reddy-23501723a
+                         </a>
+                    </p>
+                
+                    <p>
+                        <img
+                            src="github-dark.png"
+                            alt="GitHub"
+                            class="social-icon"
+                            data-icon
+                            data-light="github-dark.png"
+                            data-dark="github-light.png">                        
+                            <a href="https://github.com/thanay6" target="_blank" rel="noopener noreferrer">https://github.com/thanay6
+                        </a>
+                    </p>
+                
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form">
+                
+                    <form id="contactForm">
+                    
+                        <div class="form-group">
+                        
+                            <label for="name">Your Name</label>
+                        
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Enter your name"
+                                required
+                            >
+                        
+                        </div>
+                    
+                    
+                        <div class="form-group">
+                        
+                            <label for="email">Your Email</label>
+                        
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email"
+                                required
+                            >
+                        
+                        </div>
+                    
+                    
+                        <div class="form-group">
+                        
+                            <label for="subject">Subject</label>
+                        
+                            <input
+                                type="text"
+                                id="subject"
+                                name="subject"
+                                placeholder="Enter subject"
+                                required
+                            >
+                        
+                        </div>
+                    
+                    
+                        <div class="form-group">
+                        
+                            <label for="message">Message</label>
+                        
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="6"
+                                placeholder="Write your message..."
+                                required
+                            ></textarea>
+                        
+                        </div>
+                    
+                    
+                        <button type="submit" id="sendBtn">
+                            Send Message
+                        </button>
+                    
+                        <p id="formStatus" aria-live="polite"></p>
+                    
+                    </form>
+                
+                </div>
+            
+            </div>
+        
         </section>
 
-        <section id="experience">
-            <h2>Experience</h2>
-        </section>
-
-        <section id="about">
-            <h2>About</h2>
-        </section> -->
 
     </main>
     <button class="help-button" aria-label="Help" title="Need Help?">
-        <img src="chat.svg" alt="chat">
+        <a href="#contact">
+            <img src="bubble-chat-dark.png" alt="chat">
+        </a>
+        
     </button>
     
 
-    <hr>
     <footer id="footer" class="site-footer">
         <div class="container">
             <div class="footer-grid">
@@ -296,14 +725,39 @@
                     <a href="" target="_blank">Site source</a>
                 </p>
                 <div class="footer-social">
-                    <a href="https://www.linkedin.com/in/thanay-reddy-23501723a" target="_blank">
-                        <img src="FaLinkedin.svg" alt="linkedin">
+
+                    <!-- LinkedIn -->
+                    <a href="https://www.linkedin.com/in/thanay-reddy-23501723a" target="_blank" rel="noopener noreferrer">
+                        <img
+                            src="envelopeDark.png"
+                            alt="LinkedIn"
+                            class="social-icon"
+                            data-icon
+                            data-light="linkedin-logo-dark.png"
+                            data-dark="linkedin-logo-light.png">
                     </a>
-                     <a href="https://www.linkedin.com/in/thanay-reddy-23501723a" target="_blank">
-                        <img src="FaGithub.svg" alt="github">
+
+                    <!-- GitHub -->
+                    <a href="https://github.com/thanay6"
+                       target="_blank" rel="noopener noreferrer">
+                        <img
+                            src="github-dark.png"
+                            alt="GitHub"
+                            class="social-icon"
+                            data-icon
+                            data-light="github-dark.png"
+                            data-dark="github-light.png">
                     </a>
-                     <a href="kothathanay6677@gmail.com" target="_blank">
-                        <img src="GrMail.svg" alt="email">
+                    <!-- Email -->
+                     <a href="kothathanay6677@gmail.com" target="_blank">                        
+                        <img
+                            src="mail_dark.png"
+                            alt="email"
+                            class="social-icon"
+                            data-icon
+                            data-light="mail_dark.png"
+                            data-dark="mail_light.png">
+                        
                     </a>
                 </div>
             </div>
@@ -312,5 +766,11 @@
 
     
 
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <!-- Portfolio JavaScript -->
+    <script src="contact.js"></script>
+    <script src="theme.js"></script>
 </body>
 </html>

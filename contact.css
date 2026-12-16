@@ -1,0 +1,273 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    border: 0px;
+    box-sizing: border-box;
+    
+}
+
+header {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    padding-top: 100px;
+    background-color: black;
+    color: white;
+}
+
+.home-main {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 24px;
+    
+}
+
+.site-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    margin: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.nav-container{
+    max-width: 1320px;
+    margin: 0 auto;
+    background-color:black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 20px 24px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    
+    gap: 15px;
+}
+.brand img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+#name {
+    font-size: 28px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.nav-links{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    color: inherit;
+    transition: color 0.3s ease;
+   
+}
+
+.nav-links a:hover {
+    color: #007bff;
+}
+
+
+hr {
+    border: none;
+    height: 0.5px;
+    background-color: white;
+    margin: 0;
+}
+
+.intro-container{
+    /* padding: 20px; */
+    margin: 10px;
+    display: grid;
+    margin-inline: auto;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    column-gap: 50px;
+    /* justify-items: end; */
+    align-items: center;
+}
+
+.intro-container h1{
+    max-width: 8ch;
+    font-size: clamp(1rem, 6.5vw, 6rem);
+    font-weight: 620;
+    letter-spacing: -.055em;
+    line-height: .99;
+}
+
+.intro-role{
+    margin-top: 5px;
+    /* margin-top: var(--space-5); */
+    font-size: clamp(1.1rem, 1.8vw, 1.45rem);
+    font-weight: 530;
+    line-height: 1.35;
+}
+
+.intro-links{
+    display: flex;
+    justify-content: space-between;
+}
+
+.intro-actions a{
+    margin-top: 5px;
+}
+
+.project-button{
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #007bff;
+    min-height: 44px;
+    padding: .6rem 1.15rem;
+    border-radius: .35rem;
+    font-weight: 600;
+    color: white;
+    transition: background-color .15s ease;
+}
+
+.resume-link{
+    color: #94bcff;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-decoration-color: var(--border-strong);
+    text-underline-offset: .24em;
+}
+
+.intro-copy img{
+    width: 100px;
+}
+.intro-copy {
+    grid-area: 1 / 1 / 2 / 2; 
+}
+.intro-skills { 
+    grid-area: 1 / 2 / 2 / 3;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 25px;
+    border: 1px solid white;
+    background: #181b20;
+}
+
+.intro-skills h3{
+    margin: 2px 0px;
+    
+}
+
+.lang {
+    margin: 2px 0px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.about-countainer{
+    margin: 10px 0px;
+}
+.about-container #about-me {
+    font-size: 3rem;
+    margin-top: 20px;
+}
+
+.about-defi{
+    font-size: 17px;
+    line-height: 1.7;
+    margin: 20px 0px;
+}
+.skills-category {
+    margin-bottom: 25px;
+}
+
+.skills-category h4 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    /* color: #9ecbff; */
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills-list span {
+    padding: 9px 16px;
+    background: #181b20;
+    border: 1px solid #444;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.skills-list span:hover {
+    background: #087cf5;
+    border-color: #087cf5;
+    transform: translateY(-3px);
+}
+
+.footer{
+    width: 100%;
+    max-width: 1320px;
+    margin: 20px auto 20px;
+    padding: 0 24px;
+}
+
+.site-footer {
+    padding: 20px 24px;
+    width: 100%;
+    border-top: 1px solid var(--border-color);
+    color: var(--text-muted);
+    font-size: .9rem;
+}
+
+.container {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+.footer-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: .6rem 1.25rem;
+}
+
+.footer-social{
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-social img{
+    width: 20px;
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+
+}
