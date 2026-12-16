@@ -29,6 +29,7 @@
     --bg-card: #1e293b;
     --text-primary: #f8fafc;
     --text-secondary: #94a3b8;
+    --text-third: #c4b5fd;
     --accent: #8b5cf6;
     --accent-hover: #7c3aed;
     --border-color: #334155;
@@ -48,6 +49,7 @@
     --bg-card: #ffffff;
     --text-primary: #0f172a;
     --text-secondary: #475569;
+    --text-third: #6d28d9;
     --accent: #7c3aed;
     --accent-hover: #6d28d9;
     --border-color: #e2e8f0;
@@ -248,7 +250,7 @@ hr {
     max-width: 650px;
     margin: 15px 0;
 
-    color: #a9bdff;
+    color: var(--text-third);
     font-size: clamp(18px, 2vw, 24px);
     font-weight: 600;
     line-height: 1.5;
@@ -295,7 +297,7 @@ hr {
 }
 
 .resume-link {
-    color: #a9bdff;
+    color: var(--text-third);
     font-weight: 600;
     text-decoration: none;
     border-bottom: 1px solid var(--accent);
@@ -303,7 +305,7 @@ hr {
 }
 
 .resume-link:hover {
-    color: white;
+    color: rgb(49, 19, 181);
 }
 
 
@@ -391,7 +393,7 @@ hr {
 }
 
 .skills-category h4 {
-    color: #c6d2ff;
+    color: var(--text-third);
     font-size: 18px;
     margin-bottom: 15px;
 }
@@ -453,7 +455,7 @@ hr {
 
 .company h3 {
     font-size: 23px;
-    color: #a9bdff;
+    color: var(--text-third);
     margin-bottom: 5px;
 }
 
@@ -479,7 +481,7 @@ hr {
 
 .company > p:last-child {
     margin-top: 20px;
-    color: #c6d2ff;
+    color: var(--text-third);
     line-height: 1.8;
 }
 
@@ -533,7 +535,7 @@ hr {
 .project-card h3 {
     font-size: 21px;
     margin-bottom: 12px;
-    color: #d4ddff;
+    color: var(--text-third);
 }
 
 .project-card p {
@@ -549,7 +551,7 @@ hr {
 
     border-radius: 20px;
     background: rgba(99, 140, 255, 0.15);
-    color: #a9bdff !important;
+    color: var(--text-third) !important;
     font-size: 12px;
 }
 
@@ -565,7 +567,7 @@ hr {
     border-radius: 6px;
 
     background: rgba(99, 140, 255, 0.15);
-    color: #c6d2ff;
+    color: var(--text-third);
     border: 1px solid rgba(99, 140, 255, 0.2);
 
     font-size: 12px;
@@ -578,13 +580,13 @@ hr {
 
 .project-links a {
     display: inline-block;
-    color: #9eb7ff;
+    color: var(--accent);
     font-weight: 600;
     text-decoration: none;
 }
 
 .project-links a:hover {
-    color: white;
+    color: var(--accent-hover);
 }
 
 
@@ -634,7 +636,7 @@ hr {
 
 .form-group label {
     font-weight: 600;
-    color: #d4ddff;
+    color: var(--text-third);
 }
 
 .form-group input,
