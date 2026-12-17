@@ -373,11 +373,17 @@ hr {
 }
 
 .about-defi {
-    max-width: 1050px;
+    /* max-width: 1050px; */
     color: var(--text-secondary);
     font-size: 16px;
     line-height: 2;
     margin: 20px 0 35px;
+}
+
+.about-defi p {
+    width: 100%;
+    margin: 0;
+    text-align: justify;
 }
 
 .about-container > h3:not(#about-me) {
@@ -744,7 +750,7 @@ hr {
 .help-button {
     position: fixed;
     right: 25px;
-    bottom: 30px;
+    bottom: 100px;
 
     width: 55px;
     height: 55px;
@@ -774,6 +780,47 @@ hr {
 }
 
 .help-button:hover {
+    transform: scale(1.1);
+}
+
+
+/* =========================================
+   10. FLOATING UP ARROW BUTTON
+========================================= */
+
+.scroller-top {
+    position: fixed;
+    right: 25px;
+    bottom: 30px;
+
+    width: 55px;
+    height: 55px;
+
+    border: none;
+    border-radius: 50%;
+    /* background: var(--accent); */
+    background: linear-gradient(
+        145deg,
+        rgba(102, 126, 234, 0.24),
+        rgba(118, 75, 162, 0.18)
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+    z-index: 1000;
+
+    transition: transform var(--transition);
+}
+
+.scroller-top img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+.scroller-top :hover {
     transform: scale(1.1);
 }
 
