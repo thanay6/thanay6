@@ -30,6 +30,7 @@
     --text-primary: #f8fafc;
     --text-secondary: #94a3b8;
     --text-third: #c4b5fd;
+    --text-form-input: #ffff;
     --accent: #8b5cf6;
     --accent-hover: #7c3aed;
     --border-color: #334155;
@@ -50,6 +51,7 @@
     --text-primary: #0f172a;
     --text-secondary: #475569;
     --text-third: #6d28d9;
+    --text-form-input: #000000;
     --accent: #7c3aed;
     --accent-hover: #6d28d9;
     --border-color: #e2e8f0;
@@ -649,7 +651,7 @@ hr {
     outline: none;
 
     background: rgba(255, 255, 255, 0.06);
-    color: white;
+    color: var(--text-form-input);
 
     font: inherit;
     transition: border-color var(--transition);
